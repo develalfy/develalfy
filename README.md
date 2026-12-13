@@ -1,3 +1,5 @@
+<a href="https://develalfy.me"><img src="assets/banner.png" alt="Ashraf Elalfi — Backend systems at scale. AI agents in production. Senior Backend Engineer, 13+ years. develalfy.me" width="100%"></a>
+
 ### Hi there 👋
 
 - 🚀 Currently working on exciting projects  
